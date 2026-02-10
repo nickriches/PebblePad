@@ -91,9 +91,6 @@ ui <- page_fluid( # UI specificiation
   theme = bs_theme(bootswatch = "cerulean"),
   navbarPage("🧭 Pebble Pad Explorer", # navbarPage Pebble Pad Explorer ----
              tabPanel("Enter data",
-                      
-                      h1("Strictly for Proof of concept. Do not upload data unless it has been rigorously anonymised"),
-                      
                       fluidRow(
                         column(3, checkboxInput("tlr", "Truncate long responses", TRUE)
                         ),
